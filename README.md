@@ -59,4 +59,4 @@ Requires macOS 13 (Ventura) or later.
 
 ---
 
-Free and open to use. Built by [@andrd3v](https://github.com/andrd3v).
+Free and open to use. Built by [@andrd3v](https://github.com/andrd3v) and [@nkhmelni](https://github.com/nkhmelni).
